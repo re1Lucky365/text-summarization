@@ -1,3 +1,5 @@
+Roadtrippers' Ghost-Hunting Gear Guide
+Roadtrippers' Ghost-Hunting Gear Guide
 # Text Summarization
 ### Using extractive and abstractive approaches to create summaries
 
